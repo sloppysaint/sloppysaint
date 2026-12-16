@@ -17,7 +17,6 @@ Computer Science & Engineering graduate who likes shipping things end to end: th
 
 - 💼 **Currently:** working at **Ethara AI**
 - 🎓 **Experience:** completed 4 internships during college
-- 🔭 **Building:** [Intent](https://github.com/sloppysaint/Intent-Email), a job-application tracker that builds itself from your Gmail inbox
 - 🤝 **Contributing to:** [memos](https://github.com/usememos/memos), an open-source note-taking app
 - 🌱 **Exploring:** LLM-powered apps, multi-agent systems and backend architecture
 - 🧩 **Also into:** data structures, algorithms and problem-solving in C++
