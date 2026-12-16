@@ -38,11 +38,7 @@ Connects to Gmail and builds a job-application tracker automatically: applicatio
 
 ### memos
 
-I contribute to [usememos/memos](https://github.com/usememos/memos), the open-source, self-hosted note-taking app. My pull requests so far, all on the web client:
-
-- [#6767](https://github.com/usememos/memos/pull/6767): match a browser language by its whole language code
-- [#6765](https://github.com/usememos/memos/pull/6765): list Photoshop attachments in the memo editor
-- [#6764](https://github.com/usememos/memos/pull/6764): show short type labels for office documents and archives
+I contribute to [usememos/memos](https://github.com/usememos/memos), the open-source, self-hosted note-taking app.
 
 ## Tech stack
 
