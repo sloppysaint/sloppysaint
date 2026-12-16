@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 <a href="https://github.com/sloppysaint">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Piyush+%F0%9F%91%8B;Full-stack+developer;I+build+AI-powered+tools+people+actually+use;Next.js+%C2%B7+Spring+Boot+%C2%B7+Python" alt="Hi, I'm Piyush. Full-stack developer building AI-powered tools." />
@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/piyush-khattar-39b49a261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-</div>
+</div> -->
 
 ## About me
 
